@@ -1,0 +1,993 @@
+/* ============================================================
+   ARANOZ PREMIUM BOTANICAL E-COMMERCE STYLES
+   ============================================================ */
+:root {
+    --aranoz-forest: #183D2B;
+    --aranoz-primary: #285C3A;
+    --aranoz-primary-hover: #1E492D;
+    --aranoz-sage: #E6EEE2;
+    --aranoz-sage-soft: #F2F6EF;
+    --aranoz-bg: #F8FAF6;
+    --aranoz-white: #FFFFFF;
+    --aranoz-text: #1F2923;
+    --aranoz-muted: #5F6E65;
+    --aranoz-accent: #E98A48;
+    --aranoz-accent-hover: #D67634;
+    --aranoz-border: #E2E9DF;
+    --aranoz-shadow-sm: 0 6px 18px rgba(24, 61, 43, 0.05);
+    --aranoz-shadow-md: 0 14px 32px rgba(24, 61, 43, 0.09);
+    --aranoz-shadow-lg: 0 22px 48px rgba(16, 42, 29, 0.16);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--aranoz-bg);
+    color: var(--aranoz-text);
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    color: var(--aranoz-forest);
+}
+
+/* Polished Header / Navbar Polish */
+.main_menu,
+header.main_menu,
+.navbar {
+    background-color: rgba(255, 255, 255, 0.96) !important;
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--aranoz-border);
+    box-shadow: 0 4px 20px rgba(24, 61, 43, 0.04);
+    transition: all 0.25s ease;
+}
+
+.main_menu .navbar-brand {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    color: var(--aranoz-forest) !important;
+    letter-spacing: 0.5px;
+}
+
+.main_menu .nav-link {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600 !important;
+    font-size: 0.92rem;
+    color: var(--aranoz-text) !important;
+    padding: 10px 16px !important;
+    border-radius: 8px;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.main_menu .nav-link:hover,
+.main_menu .nav-item.active .nav-link {
+    color: var(--aranoz-primary) !important;
+    background-color: var(--aranoz-sage-soft);
+}
+
+/* Hero Section */
+.aranoz-home-page .hero-section {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #133323 0%, #183D2B 48%, #285C3A 100%);
+    color: var(--aranoz-white);
+    padding: 84px 0 88px;
+}
+
+.aranoz-home-page .hero-bg-shape {
+    position: absolute;
+    top: -120px;
+    right: -100px;
+    width: 520px;
+    height: 520px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(230, 238, 226, 0.14) 0%, rgba(230, 238, 226, 0) 70%);
+    pointer-events: none;
+}
+
+.aranoz-home-page .hero-bg-glow {
+    position: absolute;
+    bottom: -140px;
+    left: -80px;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(233, 138, 72, 0.14) 0%, rgba(233, 138, 72, 0) 70%);
+    pointer-events: none;
+}
+
+.aranoz-home-page .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: var(--aranoz-sage);
+    padding: 7px 16px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    margin-bottom: 20px;
+}
+
+.aranoz-home-page .hero-title {
+    font-size: clamp(2.35rem, 4.5vw, 3.65rem);
+    font-weight: 800;
+    line-height: 1.14;
+    color: var(--aranoz-white);
+    margin: 0 0 18px;
+    letter-spacing: -0.5px;
+}
+
+.aranoz-home-page .hero-title em {
+    font-style: normal;
+    color: #A8E0B9;
+}
+
+.aranoz-home-page .hero-subtitle {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: rgba(248, 250, 246, 0.86);
+    max-width: 520px;
+    margin: 0 0 30px;
+}
+
+.aranoz-home-page .hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 38px;
+}
+
+.aranoz-home-page .btn-primary-aranoz,
+.aranoz-home-page .btn-outline-aranoz,
+.aranoz-home-page .btn-accent-aranoz {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 13px 26px;
+    border-radius: 12px;
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-size: 0.92rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease, color 0.22s ease;
+    cursor: pointer;
+}
+
+.aranoz-home-page .btn-primary-aranoz {
+    background-color: var(--aranoz-primary);
+    color: var(--aranoz-white);
+    border: 1.5px solid var(--aranoz-primary);
+}
+
+.aranoz-home-page .btn-primary-aranoz:hover {
+    background-color: var(--aranoz-forest);
+    border-color: var(--aranoz-forest);
+    color: var(--aranoz-white);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(24, 61, 43, 0.18);
+}
+
+.aranoz-home-page .hero-btn-light {
+    background-color: var(--aranoz-white) !important;
+    color: var(--aranoz-forest) !important;
+    border-color: var(--aranoz-white) !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+}
+
+.aranoz-home-page .hero-btn-light:hover {
+    background-color: var(--aranoz-sage) !important;
+    border-color: var(--aranoz-sage) !important;
+    color: var(--aranoz-forest) !important;
+}
+
+.aranoz-home-page .btn-outline-aranoz {
+    background-color: transparent;
+    color: var(--aranoz-forest);
+    border: 1.5px solid var(--aranoz-primary);
+}
+
+.aranoz-home-page .btn-outline-aranoz:hover {
+    background-color: var(--aranoz-primary);
+    color: var(--aranoz-white);
+    transform: translateY(-2px);
+}
+
+.aranoz-home-page .hero-btn-ghost {
+    border-color: rgba(255, 255, 255, 0.42) !important;
+    color: var(--aranoz-white) !important;
+}
+
+.aranoz-home-page .hero-btn-ghost:hover {
+    background-color: rgba(255, 255, 255, 0.14) !important;
+    border-color: var(--aranoz-white) !important;
+    color: var(--aranoz-white) !important;
+}
+
+.aranoz-home-page .btn-accent-aranoz {
+    background-color: var(--aranoz-accent);
+    color: var(--aranoz-white);
+    border: 1.5px solid var(--aranoz-accent);
+}
+
+.aranoz-home-page .btn-accent-aranoz:hover {
+    background-color: var(--aranoz-accent-hover);
+    border-color: var(--aranoz-accent-hover);
+    color: var(--aranoz-white);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(233, 138, 72, 0.32);
+}
+
+.aranoz-home-page .hero-stats {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.aranoz-home-page .hero-stat-num {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--aranoz-white);
+    line-height: 1.15;
+}
+
+.aranoz-home-page .hero-stat-label {
+    font-size: 0.8rem;
+    color: rgba(230, 238, 226, 0.78);
+    margin-top: 3px;
+}
+
+.aranoz-home-page .hero-stat-divider {
+    width: 1px;
+    height: 34px;
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.aranoz-home-page .hero-image-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aranoz-home-page .hero-img-card {
+    position: relative;
+    width: 100%;
+    max-width: 490px;
+    background: linear-gradient(160deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04));
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 26px;
+    padding: 18px;
+    box-shadow: var(--aranoz-shadow-lg);
+}
+
+.aranoz-home-page .hero-img-frame {
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: var(--aranoz-sage);
+    aspect-ratio: 4 / 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.aranoz-home-page .hero-img-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.aranoz-home-page .hero-floating-badge {
+    position: absolute;
+    bottom: -18px;
+    left: 22px;
+    background-color: var(--aranoz-white);
+    color: var(--aranoz-forest);
+    border: 1px solid var(--aranoz-border);
+    border-radius: 14px;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: var(--aranoz-shadow-md);
+}
+
+.aranoz-home-page .badge-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: var(--aranoz-sage);
+    color: var(--aranoz-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.aranoz-home-page .badge-kicker {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--aranoz-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.aranoz-home-page .badge-value {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--aranoz-forest);
+}
+
+/* Section Layout & Headers */
+.aranoz-home-page .section-padding {
+    padding: 76px 0;
+}
+
+.aranoz-home-page .section-padding-sm {
+    padding: 36px 0;
+}
+
+.aranoz-home-page .section-bg {
+    background-color: var(--aranoz-sage-soft);
+    border-top: 1px solid var(--aranoz-border);
+    border-bottom: 1px solid var(--aranoz-border);
+}
+
+.aranoz-home-page .section-header {
+    margin-bottom: 44px;
+}
+
+.aranoz-home-page .section-header.center {
+    text-align: center;
+    max-width: 660px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.aranoz-home-page .section-tag {
+    display: inline-block;
+    background-color: var(--aranoz-sage);
+    color: var(--aranoz-primary);
+    border: 1px solid var(--aranoz-border);
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    margin-bottom: 12px;
+}
+
+.aranoz-home-page .section-title {
+    font-size: clamp(1.75rem, 3vw, 2.35rem);
+    font-weight: 700;
+    color: var(--aranoz-forest);
+    margin: 0 0 12px;
+    line-height: 1.2;
+}
+
+.aranoz-home-page .section-title span {
+    color: var(--aranoz-primary);
+}
+
+.aranoz-home-page .section-subtitle {
+    font-size: 0.98rem;
+    color: var(--aranoz-muted);
+    line-height: 1.65;
+    margin: 0;
+}
+
+/* Category Grid */
+.aranoz-home-page .category-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    grid-auto-rows: 230px;
+    gap: 20px;
+}
+
+.aranoz-home-page .category-card {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    background-color: var(--aranoz-forest);
+    box-shadow: var(--aranoz-shadow-sm);
+    border: 1px solid var(--aranoz-border);
+}
+
+.aranoz-home-page .category-card.featured {
+    grid-row: span 2;
+}
+
+.aranoz-home-page .category-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.aranoz-home-page .category-card:hover .category-card-img {
+    transform: scale(1.06);
+}
+
+.aranoz-home-page .category-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(16, 42, 29, 0.08) 0%, rgba(16, 42, 29, 0.84) 100%);
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+.aranoz-home-page .category-pill {
+    background-color: var(--aranoz-accent);
+    color: var(--aranoz-white);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+.aranoz-home-page .category-card-title {
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: var(--aranoz-white);
+    margin: 0 0 4px;
+}
+
+.aranoz-home-page .category-card.featured .category-card-title {
+    font-size: 1.45rem;
+}
+
+.aranoz-home-page .category-card-count {
+    font-size: 0.83rem;
+    color: rgba(230, 238, 226, 0.86);
+    margin: 0 0 12px;
+}
+
+.aranoz-home-page .category-card-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background-color: rgba(255, 255, 255, 0.94);
+    color: var(--aranoz-forest);
+    padding: 7px 14px;
+    border-radius: 9px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.aranoz-home-page .category-card-btn:hover {
+    background-color: var(--aranoz-primary);
+    color: var(--aranoz-white);
+}
+
+/* Product Grid & Cards */
+.aranoz-home-page .product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.aranoz-home-page .product-card {
+    background-color: var(--aranoz-white);
+    border: 1px solid var(--aranoz-border);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: var(--aranoz-shadow-sm);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.aranoz-home-page .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--aranoz-shadow-md);
+    border-color: #C9D8C3;
+}
+
+.aranoz-home-page .product-card-image-wrap {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    background-color: var(--aranoz-sage-soft);
+    overflow: hidden;
+}
+
+.aranoz-home-page .product-img-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.aranoz-home-page .product-card-image-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s ease;
+}
+
+.aranoz-home-page .product-card:hover .product-card-image-wrap img {
+    transform: scale(1.06);
+}
+
+.aranoz-home-page .product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+}
+
+.aranoz-home-page .new-badge {
+    background-color: var(--aranoz-forest);
+    color: var(--aranoz-white);
+}
+
+.aranoz-home-page .bestseller-badge {
+    background-color: var(--aranoz-accent);
+    color: var(--aranoz-white);
+}
+
+.aranoz-home-page .out-badge {
+    background-color: #B42318;
+    color: var(--aranoz-white);
+}
+
+.aranoz-home-page .product-actions-hover {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.aranoz-home-page .product-card:hover .product-actions-hover {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.aranoz-home-page .product-action-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    background-color: var(--aranoz-white);
+    color: var(--aranoz-forest);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.aranoz-home-page .product-action-icon:hover {
+    background-color: var(--aranoz-primary);
+    color: var(--aranoz-white);
+}
+
+.aranoz-home-page .product-card-body {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.aranoz-home-page .product-category-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--aranoz-primary);
+    margin-bottom: 5px;
+}
+
+.aranoz-home-page .product-card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 10px;
+    line-height: 1.35;
+}
+
+.aranoz-home-page .product-card-title a {
+    color: var(--aranoz-forest);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.aranoz-home-page .product-card-title a:hover {
+    color: var(--aranoz-primary);
+}
+
+.aranoz-home-page .product-price-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 14px;
+    margin-top: auto;
+}
+
+.aranoz-home-page .product-price {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--aranoz-forest);
+}
+
+.aranoz-home-page .product-delivery-note {
+    font-size: 0.73rem;
+    color: var(--aranoz-muted);
+}
+
+.aranoz-home-page .product-card-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.aranoz-home-page .btn-add-cart {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 14px;
+    border-radius: 10px;
+    background-color: var(--aranoz-primary);
+    color: var(--aranoz-white);
+    font-size: 0.84rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid var(--aranoz-primary);
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.aranoz-home-page .btn-add-cart:hover {
+    background-color: var(--aranoz-forest);
+    border-color: var(--aranoz-forest);
+    color: var(--aranoz-white);
+}
+
+.aranoz-home-page .btn-add-cart.in-cart {
+    background-color: var(--aranoz-sage);
+    color: var(--aranoz-forest);
+    border-color: var(--aranoz-border);
+}
+
+.aranoz-home-page .btn-add-cart.disabled {
+    background-color: #EEF1EE;
+    border-color: #DCE2DC;
+    color: #8A948D;
+    cursor: not-allowed;
+}
+
+.aranoz-home-page .btn-view-detail {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    border: 1px solid var(--aranoz-border);
+    background-color: var(--aranoz-bg);
+    color: var(--aranoz-forest);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.aranoz-home-page .btn-view-detail:hover {
+    background-color: var(--aranoz-sage);
+    color: var(--aranoz-primary);
+}
+
+.aranoz-home-page .empty-catalog-box {
+    text-align: center;
+    padding: 48px 24px;
+    background-color: var(--aranoz-white);
+    border: 1px dashed var(--aranoz-border);
+    border-radius: 18px;
+    color: var(--aranoz-muted);
+}
+
+.aranoz-home-page .empty-catalog-box i {
+    font-size: 2rem;
+    color: var(--aranoz-primary);
+    margin-bottom: 12px;
+}
+
+/* Feature Cards */
+.aranoz-home-page .feature-card {
+    height: 100%;
+    background-color: var(--aranoz-white);
+    border: 1px solid var(--aranoz-border);
+    border-radius: 18px;
+    padding: 28px 24px;
+    box-shadow: var(--aranoz-shadow-sm);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.aranoz-home-page .feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--aranoz-shadow-md);
+}
+
+.aranoz-home-page .feature-icon-wrap {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background-color: var(--aranoz-sage);
+    color: var(--aranoz-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    margin-bottom: 18px;
+}
+
+.aranoz-home-page .feature-title {
+    font-size: 1.08rem;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.aranoz-home-page .feature-desc {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: var(--aranoz-muted);
+    margin: 0;
+}
+
+/* Promotional Banner */
+.aranoz-home-page .promo-banner {
+    background: linear-gradient(125deg, var(--aranoz-forest) 0%, var(--aranoz-primary) 100%);
+    border-radius: 22px;
+    padding: 46px 44px;
+    color: var(--aranoz-white);
+    box-shadow: var(--aranoz-shadow-md);
+}
+
+.aranoz-home-page .promo-banner-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(255, 255, 255, 0.14);
+    color: var(--aranoz-sage);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.aranoz-home-page .promo-banner-title {
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    font-weight: 700;
+    color: var(--aranoz-white);
+    margin: 0 0 12px;
+}
+
+.aranoz-home-page .promo-banner-subtitle {
+    font-size: 0.98rem;
+    line-height: 1.65;
+    color: rgba(230, 238, 226, 0.9);
+    max-width: 580px;
+    margin: 0 0 24px;
+}
+
+.aranoz-home-page .promo-highlight-box {
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 18px;
+    padding: 24px 28px;
+    text-align: center;
+}
+
+.aranoz-home-page .promo-highlight-num {
+    font-family: 'Poppins', sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #A8E0B9;
+    line-height: 1.1;
+}
+
+.aranoz-home-page .promo-highlight-label {
+    font-weight: 700;
+    font-size: 0.95rem;
+    color: var(--aranoz-white);
+    margin-top: 4px;
+}
+
+.aranoz-home-page .promo-highlight-sub {
+    font-size: 0.78rem;
+    color: rgba(230, 238, 226, 0.8);
+    margin-top: 6px;
+}
+
+/* Newsletter */
+.aranoz-home-page .newsletter-section {
+    background-color: var(--aranoz-white);
+    border: 1px solid var(--aranoz-border);
+    border-radius: 22px;
+    padding: 46px 28px;
+    text-align: center;
+    box-shadow: var(--aranoz-shadow-sm);
+}
+
+.aranoz-home-page .newsletter-title {
+    font-size: clamp(1.55rem, 2.6vw, 2.05rem);
+    font-weight: 700;
+    margin: 8px 0 10px;
+}
+
+.aranoz-home-page .newsletter-subtitle {
+    font-size: 0.95rem;
+    color: var(--aranoz-muted);
+    max-width: 540px;
+    margin: 0 auto 24px;
+}
+
+.aranoz-home-page .newsletter-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    max-width: 520px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.aranoz-home-page .newsletter-input {
+    flex: 1 1 260px;
+    min-height: 48px;
+    padding: 11px 16px;
+    border-radius: 12px;
+    border: 1.5px solid var(--aranoz-border);
+    background-color: var(--aranoz-bg);
+    font-size: 0.92rem;
+    color: var(--aranoz-text);
+}
+
+.aranoz-home-page .newsletter-input:focus {
+    outline: none;
+    background-color: var(--aranoz-white);
+    border-color: var(--aranoz-primary);
+    box-shadow: 0 0 0 3px rgba(40, 92, 58, 0.12);
+}
+
+.aranoz-home-page .btn-primary-aranoz.is-subscribed {
+    background-color: #1E6F3D;
+    border-color: #1E6F3D;
+}
+
+/* Footer Polish */
+footer,
+.footer_part {
+    background-color: var(--aranoz-forest) !important;
+    color: rgba(230, 238, 226, 0.85) !important;
+    padding-top: 56px;
+}
+
+footer h4,
+.footer_part h4 {
+    color: var(--aranoz-white) !important;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+footer a,
+.footer_part a {
+    color: rgba(230, 238, 226, 0.78) !important;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+footer a:hover,
+.footer_part a:hover {
+    color: var(--aranoz-white) !important;
+}
+
+/* Subtle Reveal Animation */
+@keyframes aranozFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.aranoz-home-page .fade-in-up {
+    animation: aranozFadeUp 0.55s ease both;
+}
+
+.aranoz-home-page .fade-in-up-delay-1 {
+    animation-delay: 0.08s;
+}
+
+.aranoz-home-page .fade-in-up-delay-2 {
+    animation-delay: 0.16s;
+}
+
+.aranoz-home-page .fade-in-up-delay-3 {
+    animation-delay: 0.24s;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1199.98px) {
+    .aranoz-home-page .product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 991.98px) {
+    .aranoz-home-page .hero-section {
+        padding: 60px 0 68px;
+    }
+
+    .aranoz-home-page .category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 220px;
+    }
+
+    .aranoz-home-page .category-card.featured {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .aranoz-home-page .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .aranoz-home-page .section-padding {
+        padding: 52px 0;
+    }
+
+    .aranoz-home-page .category-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 210px;
+    }
+
+    .aranoz-home-page .category-card.featured {
+        grid-column: span 1;
+    }
+
+    .aranoz-home-page .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .aranoz-home-page .promo-banner {
+        padding: 32px 22px;
+    }
+
+    .aranoz-home-page .hero-floating-badge {
+        position: static;
+        margin-top: 14px;
+    }
+}

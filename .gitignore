@@ -1,0 +1,11 @@
+
+.env
+.env.*
+!.env.example
+node_modules/
+vendor/
+*.log
+*.zip
+*.rar
+*.bak
+Thumbs.db

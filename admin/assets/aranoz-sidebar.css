@@ -1,0 +1,314 @@
+/* Shared Reference Sidebar UI — Matches All Customers Page */
+.aranoz-sidebar {
+    width: 264px;
+    min-width: 264px;
+    max-width: 264px;
+    background-color: #183D2B;
+    color: rgba(255, 255, 255, 0.88);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 1045;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 6px 0 24px rgba(16, 42, 29, 0.08);
+    font-family: 'Inter', 'Poppins', sans-serif;
+    line-height: 1.5;
+}
+
+.aranoz-sidebar *,
+.aranoz-sidebar *::before,
+.aranoz-sidebar *::after {
+    box-sizing: border-box;
+}
+
+.aranoz-sidebar .sidebar-brand {
+    padding: 22px 20px;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.aranoz-sidebar .brand-logo-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    color: #FFFFFF;
+    min-width: 0;
+}
+
+.aranoz-sidebar .brand-icon-badge {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    min-height: 38px;
+    border-radius: 10px;
+    background-color: #285C3A;
+    color: #E6EEE2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.aranoz-sidebar .brand-title {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-size: 15.68px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+.aranoz-sidebar .brand-subtitle {
+    font-size: 11.68px;
+    font-weight: 400;
+    color: rgba(230, 238, 226, 0.72);
+    display: block;
+    margin: 2px 0 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+.aranoz-sidebar .sidebar-close-btn {
+    background: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.75);
+    margin: 0;
+    padding: 6px;
+    border-radius: 8px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.aranoz-sidebar .sidebar-close-btn:hover {
+    color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.aranoz-sidebar .sidebar-nav {
+    padding: 8px 14px 16px;
+    margin: 0;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.aranoz-sidebar .sidebar-menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.aranoz-sidebar .sidebar-menu > li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.aranoz-sidebar .sidebar-link {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    height: 41px;
+    margin: 0;
+    padding: 11px 14px;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, 0.78);
+    background-color: transparent;
+    text-decoration: none;
+    font-family: 'Inter', 'Poppins', sans-serif;
+    font-size: 14.4px;
+    font-weight: 500;
+    line-height: 1.2;
+    transition: background-color 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+}
+
+.aranoz-sidebar .sidebar-link i {
+    width: 18px;
+    min-width: 18px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 14.72px;
+    line-height: 1;
+    color: rgba(230, 238, 226, 0.72);
+    flex-shrink: 0;
+    transition: color 0.2s ease;
+}
+
+.aranoz-sidebar .sidebar-link span {
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+.aranoz-sidebar .sidebar-link:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #FFFFFF;
+    padding-left: 16px;
+}
+
+.aranoz-sidebar .sidebar-link:hover i {
+    color: #FFFFFF;
+}
+
+.aranoz-sidebar .sidebar-link.active {
+    background-color: #285C3A;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+.aranoz-sidebar .sidebar-link.active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+    width: 3px;
+    border-radius: 0 3px 3px 0;
+    background-color: #FFFFFF;
+}
+
+.aranoz-sidebar .sidebar-link.active i {
+    color: #FFFFFF;
+}
+
+.aranoz-sidebar .sidebar-bottom {
+    padding: 14px;
+    margin: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.aranoz-sidebar .sidebar-admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    padding: 8px 10px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.aranoz-sidebar .sidebar-admin-avatar {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    min-height: 34px;
+    border-radius: 9px;
+    background-color: #285C3A;
+    color: #E6EEE2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13.6px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.aranoz-sidebar .sidebar-admin-info {
+    min-width: 0;
+    flex: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.aranoz-sidebar .sidebar-admin-name {
+    font-size: 13.6px;
+    font-weight: 600;
+    color: #FFFFFF;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+    padding: 0;
+    line-height: 1.25;
+}
+
+.aranoz-sidebar .sidebar-admin-role {
+    font-size: 11.52px;
+    font-weight: 400;
+    color: rgba(230, 238, 226, 0.68);
+    margin: 0;
+    padding: 0;
+    line-height: 1.2;
+}
+
+.aranoz-sidebar .sidebar-logout-link {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    margin: 0;
+    padding: 10px 14px;
+    border-radius: 10px;
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+    font-size: 14.08px;
+    font-weight: 500;
+    line-height: 1.2;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.aranoz-sidebar .sidebar-logout-link i {
+    width: 18px;
+    min-width: 18px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 14.4px;
+    line-height: 1;
+    color: rgba(230, 238, 226, 0.72);
+    flex-shrink: 0;
+    transition: color 0.2s ease;
+}
+
+.aranoz-sidebar .sidebar-logout-link:hover {
+    background-color: rgba(255, 255, 255, 0.07);
+    color: #FFFFFF;
+}
+
+.aranoz-sidebar .sidebar-logout-link:hover i {
+    color: #E98A48;
+}
+
+.sidebar-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(24, 61, 43, 0.45);
+    z-index: 1040;
+}
+
+.sidebar-backdrop.show {
+    display: block;
+}
+
+@media (max-width: 991.98px) {
+    .aranoz-sidebar {
+        transform: translateX(-100%);
+    }
+
+    .aranoz-sidebar.show {
+        transform: translateX(0);
+    }
+}

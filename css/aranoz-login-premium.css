@@ -1,0 +1,538 @@
+/* ============================================================
+   ARANOZ PREMIUM LOGIN PAGE STYLES
+   ============================================================ */
+.aranoz-login-page {
+    background-color: var(--aranoz-bg, #F8FAF6);
+    min-height: calc(100vh - 140px);
+    padding-bottom: 64px;
+}
+
+.aranoz-login-hero-bar {
+    background: linear-gradient(125deg, #E6EEE2 0%, #F2F6EF 100%);
+    border-bottom: 1px solid var(--aranoz-border, #E2E9DF);
+    padding: 28px 0;
+}
+
+.aranoz-login-breadcrumb-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.aranoz-login-page-title {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+    font-weight: 700;
+    color: var(--aranoz-forest, #183D2B);
+    margin: 0;
+}
+
+.aranoz-login-breadcrumb {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.86rem;
+    color: var(--aranoz-muted, #5F6E65);
+}
+
+.aranoz-login-breadcrumb a {
+    color: var(--aranoz-primary, #285C3A);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.aranoz-login-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.aranoz-login-section {
+    padding-top: 40px;
+}
+
+.aranoz-login-shell {
+    background-color: var(--aranoz-white, #FFFFFF);
+    border: 1px solid var(--aranoz-border, #E2E9DF);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(24, 61, 43, 0.08);
+    animation: aranozLoginEnter 0.45s ease both;
+}
+
+@keyframes aranozLoginEnter {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Left Botanical Visual Panel */
+.aranoz-login-visual {
+    position: relative;
+    height: 100%;
+    background: linear-gradient(155deg, #122F20 0%, #183D2B 52%, #285C3A 100%);
+    color: #FFFFFF;
+    padding: 36px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.aranoz-login-orb {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.aranoz-login-orb-top {
+    width: 280px;
+    height: 280px;
+    top: -90px;
+    right: -70px;
+    background: radial-gradient(circle, rgba(168, 224, 185, 0.18) 0%, rgba(168, 224, 185, 0) 70%);
+}
+
+.aranoz-login-orb-bottom {
+    width: 240px;
+    height: 240px;
+    bottom: -80px;
+    left: -60px;
+    background: radial-gradient(circle, rgba(233, 138, 72, 0.18) 0%, rgba(233, 138, 72, 0) 70%);
+}
+
+.aranoz-login-visual-inner {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    height: 100%;
+}
+
+.aranoz-login-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #FFFFFF;
+    width: fit-content;
+}
+
+.aranoz-login-brand-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    color: #A8E0B9;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.aranoz-login-brand-name {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    line-height: 1.1;
+    color: #FFFFFF;
+}
+
+.aranoz-login-brand-tag {
+    display: block;
+    font-size: 0.76rem;
+    color: rgba(230, 238, 226, 0.8);
+    margin-top: 2px;
+}
+
+.aranoz-login-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #E6EEE2;
+    padding: 5px 13px;
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.aranoz-login-visual-title {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-size: clamp(1.5rem, 2.4vw, 2.05rem);
+    font-weight: 700;
+    line-height: 1.22;
+    color: #FFFFFF;
+    margin: 0 0 10px;
+}
+
+.aranoz-login-visual-desc {
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: rgba(230, 238, 226, 0.86);
+    margin: 0;
+}
+
+.aranoz-login-showcase-card {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 18px;
+    padding: 10px;
+}
+
+.aranoz-login-showcase-card img {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+.aranoz-login-showcase-caption {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    color: #E6EEE2;
+    padding: 10px 6px 2px;
+    font-weight: 500;
+}
+
+.showcase-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #A8E0B9;
+    flex-shrink: 0;
+}
+
+.aranoz-login-register-box {
+    margin-top: auto;
+    background-color: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 16px;
+    padding: 16px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.register-box-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.register-box-sub {
+    font-size: 0.8rem;
+    color: rgba(230, 238, 226, 0.82);
+}
+
+.aranoz-btn-panel {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #FFFFFF;
+    color: var(--aranoz-forest, #183D2B);
+    font-weight: 700;
+    font-size: 0.84rem;
+    padding: 10px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+    white-space: nowrap;
+}
+
+.aranoz-btn-panel:hover {
+    background-color: var(--aranoz-sage, #E6EEE2);
+    color: var(--aranoz-forest, #183D2B);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Right Login Form Panel */
+.aranoz-login-form-panel {
+    height: 100%;
+    padding: 44px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--aranoz-white, #FFFFFF);
+}
+
+.aranoz-login-form-card {
+    width: 100%;
+    max-width: 420px;
+}
+
+.aranoz-login-kicker {
+    display: inline-block;
+    background-color: var(--aranoz-sage, #E6EEE2);
+    color: var(--aranoz-primary, #285C3A);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+.aranoz-login-heading {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-size: clamp(1.55rem, 2.5vw, 1.95rem);
+    font-weight: 700;
+    color: var(--aranoz-forest, #183D2B);
+    margin: 0 0 6px;
+}
+
+.aranoz-login-subheading {
+    font-size: 0.9rem;
+    color: var(--aranoz-muted, #5F6E65);
+    margin: 0 0 26px;
+}
+
+.aranoz-field-group {
+    margin-bottom: 20px;
+}
+
+.aranoz-label-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 7px;
+}
+
+.aranoz-field-label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--aranoz-forest, #183D2B);
+    margin-bottom: 7px;
+}
+
+.aranoz-label-row .aranoz-field-label {
+    margin-bottom: 0;
+}
+
+.aranoz-forgot-link {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--aranoz-primary, #285C3A);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.aranoz-forgot-link:hover {
+    color: var(--aranoz-accent, #E98A48);
+    text-decoration: underline;
+}
+
+.aranoz-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.aranoz-input-icon {
+    position: absolute;
+    left: 15px;
+    color: var(--aranoz-muted, #5F6E65);
+    font-size: 0.92rem;
+    pointer-events: none;
+    transition: color 0.2s ease;
+    z-index: 2;
+}
+
+.aranoz-input.form-control {
+    height: 48px;
+    width: 100%;
+    border-radius: 12px;
+    border: 1.5px solid var(--aranoz-border, #E2E9DF);
+    background-color: var(--aranoz-bg, #F8FAF6);
+    color: var(--aranoz-text, #1F2923);
+    font-size: 0.92rem;
+    padding: 10px 16px 10px 42px;
+    box-shadow: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.aranoz-input-wrap.has-toggle .aranoz-input.form-control {
+    padding-right: 46px;
+}
+
+.aranoz-input.form-control:focus {
+    background-color: #FFFFFF;
+    border-color: var(--aranoz-primary, #285C3A);
+    box-shadow: 0 0 0 4px rgba(40, 92, 58, 0.12);
+    outline: none;
+}
+
+.aranoz-input-wrap:focus-within .aranoz-input-icon {
+    color: var(--aranoz-primary, #285C3A);
+}
+
+.aranoz-password-toggle {
+    position: absolute;
+    right: 10px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: transparent;
+    color: var(--aranoz-muted, #5F6E65);
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    z-index: 2;
+}
+
+.aranoz-password-toggle:hover {
+    background-color: var(--aranoz-sage, #E6EEE2);
+    color: var(--aranoz-forest, #183D2B);
+}
+
+.aranoz-options-row {
+    margin-bottom: 24px;
+}
+
+.aranoz-remember-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.aranoz-checkbox {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--aranoz-primary, #285C3A);
+    cursor: pointer;
+    margin: 0;
+}
+
+.aranoz-checkbox-label {
+    font-size: 0.86rem;
+    font-weight: 500;
+    color: var(--aranoz-text, #1F2923);
+    cursor: pointer;
+    margin: 0;
+}
+
+.aranoz-login-submit.btn_3 {
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--aranoz-primary, #285C3A) 0%, var(--aranoz-forest, #183D2B) 100%);
+    color: #FFFFFF;
+    font-family: 'Poppins', 'Inter', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    box-shadow: 0 10px 22px rgba(24, 61, 43, 0.18);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+}
+
+.aranoz-login-submit.btn_3:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(24, 61, 43, 0.26);
+    filter: brightness(1.04);
+}
+
+.aranoz-login-submit.btn_3:active {
+    transform: translateY(0);
+}
+
+.aranoz-login-mobile-register {
+    display: none;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid var(--aranoz-border, #E2E9DF);
+    text-align: center;
+    font-size: 0.88rem;
+    color: var(--aranoz-muted, #5F6E65);
+}
+
+.aranoz-login-mobile-register a {
+    color: var(--aranoz-primary, #285C3A);
+    font-weight: 700;
+    text-decoration: none;
+    margin-left: 4px;
+}
+
+@media (max-width: 991.98px) {
+    .aranoz-login-visual {
+        padding: 28px 24px;
+    }
+
+    .aranoz-login-register-box {
+        display: none;
+    }
+
+    .aranoz-login-mobile-register {
+        display: block;
+    }
+
+    .aranoz-login-form-panel {
+        padding: 32px 24px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .aranoz-login-page {
+        padding-bottom: 44px;
+    }
+
+    .aranoz-login-hero-bar {
+        padding: 20px 0;
+    }
+
+    .aranoz-login-section {
+        padding-top: 24px;
+    }
+
+    .aranoz-login-shell {
+        border-radius: 18px;
+    }
+
+    .aranoz-login-visual {
+        padding: 22px 18px;
+    }
+
+    .aranoz-login-showcase-card img {
+        height: 150px;
+    }
+
+    .aranoz-login-form-panel {
+        padding: 26px 18px;
+    }
+
+    .aranoz-input.form-control {
+        height: 46px;
+        font-size: 0.9rem;
+    }
+}
